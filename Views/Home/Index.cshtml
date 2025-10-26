@@ -1,0 +1,37 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<!-- Main hero section that fills available space below navbar -->
+<div class="d-flex align-items-center justify-content-center"
+     style="min-height: calc(100vh - 70px); padding: 1rem; overflow: hidden;">
+    <div class="text-center">
+        <h1 class="display-4 text-white fw-bold mb-3">
+            🛡️ Warframe Portfolio
+        </h1>
+        <p class="lead text-white mb-4" style="font-size: 1.25rem; max-width: 700px; margin: 0 auto;">
+            This is a personal Warframe inventory portfolio built with ASP.NET Core MVC.
+            It displays my in-game collection using interactive DataTables, showcasing my playstyle of different warframes.
+        </p>
+        <a class="btn btn-outline-light btn-lg px-4 mt-3" asp-controller="Home" asp-action="DataTable">
+            View My Inventory
+        </a>
+    </div>
+</div>
+
+<style>
+    /* Keep navbar visible but prevent page scroll */
+    html, body {
+        height: 100%;
+        overflow: hidden;
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    .text-white {
+        text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+    }
+</style>
